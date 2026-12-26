@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quizz - Hachem Cheniour</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="conteneur-entete">
+            <h1>Hachem Cheniour</h1>
+            <p class="sous-titre">Étudiant en 1ère année Génie Informatique à l'IIT | Développeur Full-Stack & IA</p>
+        </div>
+        <nav aria-label="Menu principal">
+            <ul class="menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="parcours.html">Parcours</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="stages.html">Stages</a></li>
+                <li><a href="evenements.html">Évènements</a></li>
+                <li><a href="matieres.html">Matières & TP</a></li>
+                <li><a href="passions.html">Passions</a></li>
+                <li><a href="quizz.html" class="actif">Quizz</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="temoignage.html">Témoignage IIT</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Quizz : Développement Web & Informatique</h2>
+            <p>Testez vos connaissances avec ces 10 questions. Cliquez sur <strong>Valider mes réponses</strong> pour voir votre note et la correction.</p>
+
+            <form id="form-quizz">
+                <fieldset class="question">
+                    <legend>1. Que signifie l'acronyme HTML ?</legend>
+                    <label><input type="radio" name="q1" value="a"> HyperText Markup Language</label>
+                    <label><input type="radio" name="q1" value="b"> High Tech Modern Language</label>
+                    <label><input type="radio" name="q1" value="c"> Hyperlink and Text Management Language</label>
+                </fieldset>
+
+                <fieldset class="question">
+                    <legend>2. Quelle balise HTML5 est utilisée pour définir le menu de navigation principal ?</legend>
+                    <label><input type="radio" name="q2" value="a"> &lt;menu-bar&gt;</label>
+                    <label><input type="radio" name="q2" value="b"> &lt;nav&gt;</label>
+                    <label><input type="radio" name="q2" value="c"> &lt;section&gt;</label>
+                </fieldset>
+
+                <fieldset class="question">
+                    <legend>3. Quelle propriété CSS permet de changer la couleur du texte ?</legend>
+                    <label><input type="radio" name="q3" value="a"> text-color</label>
+                    <label><input type="radio" name="q3" value="b"> font-color</label>
+                    <label><input type="radio" name="q3" value="c"> color</label>
+                </fieldset>
+
+                <fieldset class="question">
+                    <legend>4. Dans un fichier HTML, où place-t-on généralement la balise &lt;link&gt; vers le fichier CSS ?</legend>
+                    <label><input type="radio" name="q4" value="a"> Dans la balise &lt;head&gt;</label>
+                    <label><input type="radio" name="q4" value="b"> Dans la balise &lt;footer&gt;</label>
+                    <label><input type="radio" name="q4" value="c"> Avant la balise &lt;!DOCTYPE html&gt;</label>
+                </fieldset>
+
+                <fieldset class="question">
+                    <legend>5. Quelle balise permet de créer une cellule d'en-tête dans un tableau HTML ?</legend>
+                    <label><input type="radio" name="q5" value="a"> &lt;td&gt;</label>
+                    <label><input type="radio" name="q5" value="b"> &lt;tr&gt;</label>
+                    <label><input type="radio" name="q5" value="c"> &lt;th&gt;</label>
+                </fieldset>
+
+                <fieldset class="question">
+                    <legend>6. En JavaScript, quelle méthode permet de sélectionner un élément par son identifiant (id) ?</legend>
+                    <label><input type="radio" name="q6" value="a"> document.getElementById()</label>
+                    <label><input type="radio" name="q6" value="b"> document.getId()</label>
+                    <label><input type="radio" name="q6" value="c"> document.selectId()</label>
+                </fieldset>
+
+                <fieldset class="question">
+                    <legend>7. Quel sélecteur CSS cible tous les éléments ayant la classe « carte » ?</legend>
+                    <label><input type="radio" name="q7" value="a"> #carte</label>
+                    <label><input type="radio" name="q7" value="b"> .carte</label>
+                    <label><input type="radio" name="q7" value="c"> *carte</label>
+                </fieldset>
+
+                <fieldset class="question">
+                    <legend>8. Quelle balise sémantique représente le pied de page d'un document ?</legend>
+                    <label><input type="radio" name="q8" value="a"> &lt;bottom&gt;</label>
+                    <label><input type="radio" name="q8" value="b"> &lt;aside&gt;</label>
+                    <label><input type="radio" name="q8" value="c"> &lt;footer&gt;</label>
+                </fieldset>
+
+                <fieldset class="question">
+                    <legend>9. Quel outil est principalement utilisé pour le contrôle de version du code source ?</legend>
+                    <label><input type="radio" name="q9" value="a"> Git</label>
+                    <label><input type="radio" name="q9" value="b"> Photoshop</label>
+                    <label><input type="radio" name="q9" value="c"> Excel</label>
+                </fieldset>
+
+                <fieldset class="question">
+                    <legend>10. Quelle attribut de la balise &lt;img&gt; fournit un texte alternatif si l'image ne s'affiche pas ?</legend>
+                    <label><input type="radio" name="q10" value="a"> title</label>
+                    <label><input type="radio" name="q10" value="b"> alt</label>
+                    <label><input type="radio" name="q10" value="c"> src</label>
+                </fieldset>
+
+                <div class="actions-form">
+                    <button type="button" class="bouton" onclick="corrigerQuizz()">Valider mes réponses</button>
+                    <button type="reset" class="bouton bouton-secondaire" onclick="reinitialiserQuizz()">Réinitialiser</button>
+                </div>
+            </form>
+
+            <div id="resultat-quizz" class="boite-resultat" hidden></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Hachem Cheniour - Mini-Projet Programmation Web I (IIT)</p>
+        <p>
+            <a href="https://github.com/hachemi007" target="_blank">GitHub</a> |
+            <a href="https://linkedin.com/in/hachem-cheniour1" target="_blank">LinkedIn</a> |
+            <a href="mailto:hachem.cheniour@gmail.com">hachem.cheniour@gmail.com</a>
+        </p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
